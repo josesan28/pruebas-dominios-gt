@@ -1,0 +1,22 @@
+{
+  "name": "pruebas-dominios-gt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/josesan28/pruebas-dominios-gt.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/josesan28/pruebas-dominios-gt/issues"
+  },
+  "homepage": "https://github.com/josesan28/pruebas-dominios-gt#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.1.2"
+  }
+}
