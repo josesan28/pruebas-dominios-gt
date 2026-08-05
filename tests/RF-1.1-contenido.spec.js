@@ -4,8 +4,7 @@ test.describe('RF-1.1 - Información principal del servicio', () => {
 
   // TC-01: Verificar título, descripción y buscador
   test('TC-01 - Verificar título, descripción y buscador visibles', async ({ page }) => {
-    await page.goto('https://gt.nic.gt/');
-    await page.waitForLoadState('networkidle');
+    await page.goto('https://gt.nic.gt/', { waitUntil: 'domcontentloaded' });
 
     // Título: Buscar el primer h1 visible, no oculto
 
